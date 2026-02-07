@@ -1,0 +1,23 @@
+<Project>
+  <!-- Globale MSBuild-Properties für alle Projekte im Repo.
+       Conditions sind jetzt auf PropertyGroup-Ebene, damit sie von MSBuild akzeptiert werden.
+  -->
+  <PropertyGroup Condition="'$(TargetFramework)'==''">
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(LangVersion)'==''">
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(ImplicitUsings)'==''">
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Nullable)'==''">
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  
+  <PropertyGroup>
+    <Deterministic Condition="'$(Deterministic)'==''">true</Deterministic>
+    <PathMap Condition="'$(PathMap)'==''">$(MSBuildProjectDirectory)=.</PathMap>
+    <ProduceReferenceAssembly Condition="'$(ProduceReferenceAssembly)'==''">true</ProduceReferenceAssembly>
+  </PropertyGroup>
+</Project>

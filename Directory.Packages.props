@@ -1,0 +1,24 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Zentrale Paketverwaltung (Directory.Packages.props).
+         Aktuell wurden in den Projekten keine <PackageReference> mit einem explicit gesetzten Version-Attribut gefunden.
+         Wenn Paketversionen zentral verwaltet werden sollen, füge hier Einträge im Format hinzu:
+
+         <PackageVersion Include="Newtonsoft.Json" Version="13.0.3" />
+
+         Falls später mehrere Versionen desselben Pakets in unterschiedlichen Projekten vorkommen,
+         sollte eine Entscheidung getroffen werden (gemeinsame Version oder projektspezifische Directory.Packages.props).
+    -->
+    <PackageVersion Include="DotNet.Glob" Version="3.1.3" />
+    <!-- Test packages -->
+    <PackageVersion Include="xunit" Version="2.9.3" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.4" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageVersion Include="FluentAssertions" Version="7.0.0" />
+    <PackageVersion Include="coverlet.collector" Version="6.0.4" />
+  </ItemGroup>
+</Project>
+

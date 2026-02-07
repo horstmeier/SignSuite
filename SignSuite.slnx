@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="compose.yaml" />
+  </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/tests/">
+    <Project Path="tests/SignSuite.Enumerator.Tests/SignSuite.Enumerator.Tests.csproj" />
+  </Folder>
+  <Project Path="src/SignSuite.Enumerator/SignSuite.Enumerator.csproj" />
+</Solution>

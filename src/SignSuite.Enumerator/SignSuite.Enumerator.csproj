@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Content Include="..\.dockerignore">
+        <Link>.dockerignore</Link>
+      </Content>
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="DotNet.Glob" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Compile Remove="examples/**" />
+      <EmbeddedResource Remove="examples/**" />
+      <None Remove="examples/**" />
+    </ItemGroup>
+
+</Project>

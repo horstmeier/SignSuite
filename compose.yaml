@@ -1,0 +1,7 @@
+﻿services:
+  signsuite.enumerator:
+    image: signsuite.enumerator
+    build:
+      context: .
+      dockerfile: SignSuite.Enumerator/Dockerfile
+
